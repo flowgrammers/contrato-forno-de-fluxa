@@ -1,0 +1,12 @@
+[
+  { "id": "m01", "em": "2027-01-04T07:12:00-03:00", "nome": "Lia", "telefone": "5500900000001", "texto": "Bom dia! Quero 2 pães de fermentação natural para hoje às 17h" },
+  { "id": "m02", "em": "2027-01-04T07:15:00-03:00", "nome": "Otto", "telefone": "5500900000002", "texto": "Oi, faz um bolo de cenoura pra mim?" },
+  { "id": "m03", "em": "2027-01-04T07:16:00-03:00", "nome": "Lia", "telefone": "5500900000001", "texto": "Bom dia! Quero 2 pães de fermentação natural para hoje às 17h" },
+  { "id": "m04", "em": "2027-01-04T08:02:00-03:00", "nome": "Nara", "telefone": "5500900000003", "texto": "6 croissants amanhã 8h, e uma dúzia de pão francês junto" },
+  { "id": "m05", "em": "2027-01-04T08:40:00-03:00", "nome": "Téo", "telefone": "5500900000004", "texto": "Vocês têm sonho de creme? Quero 10 para sexta" },
+  { "id": "m06", "em": "2027-01-04T09:05:00-03:00", "nome": "Otto", "telefone": "5500900000002", "texto": "É para quarta, às 15h" },
+  { "id": "m07", "em": "2027-01-04T09:30:00-03:00", "nome": "Iara", "telefone": "5500900000005", "texto": "Preciso de uma torta de frango para daqui a 30 minutos" },
+  { "id": "m08", "em": "2027-01-04T10:11:00-03:00", "nome": "Nara", "telefone": "5500900000003", "texto": "Mudei de ideia: tira o pão francês, deixa só os croissants" },
+  { "id": "m09", "em": "2027-01-04T11:20:00-03:00", "nome": "Davi", "telefone": "5500900000006", "texto": "Que horas vocês fecham no sábado?" },
+  { "id": "m10", "em": "2027-01-04T13:45:00-03:00", "nome": "Lia", "telefone": "5500900000001", "texto": "Cancela o meu pedido de hoje, por favor. Desculpa!" }
+]
